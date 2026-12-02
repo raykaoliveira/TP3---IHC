@@ -1,5 +1,3 @@
-## Icones e Ilustrações & Nome e logotipo
-
 # 02. Identidade Visual — mYara Pet
 
 ## 2.1. Conceito e origem do nome
@@ -12,15 +10,15 @@ A escolha também está relacionada à personalidade atribuída à personagem na
 
 A combinação entre "Miau" e "Iara" deu origem ao nome **mYara**, estabelecendo uma conexão entre o universo dos animais e a identidade cultural amazônica.
 
-Por fim, o termo **"Pet"** foi acrescentado para tornar mais clara a finalidade do produto, facilitando sua identificação pelo público como um aplicativo relacionado ao cuidado e à proteção dos animais.
+Por fim, o termo "**Pet**" foi acrescentado para tornar mais clara a finalidade do produto, facilitando sua identificação pelo público como um aplicativo relacionado ao cuidado e à proteção dos animais.
 
 ### Significado do nome
 
 | Elemento | Significado |
-|---|---|
-| Miau | Referência ao universo felino e ao apelido sugerido durante a criação. |
-| Yara | Representação da identidade amazônica, da independência e da força feminina. |
-| Pet | Identificação direta da proposta do aplicativo e de sua relação com os animais de estimação. |
+| :--- | :--- |
+| **Miau** | Referência ao universo felino e ao apelido sugerido durante a criação. |
+| **Yara** | Representação da identidade amazônica, da independência e da força feminina. |
+| **Pet** | Identificação direta da proposta do aplicativo e de sua relação com os animais de estimação. |
 
 Dessa forma, o nome mYara Pet procura unir regionalidade, personalidade e reconhecimento, construindo uma identidade que aproxima a cultura amazônica da causa animal.
 
@@ -35,13 +33,13 @@ A composição apresenta a figura da Iara acolhendo um cachorro e um gato, acomp
 ### Elementos simbólicos
 
 | Elemento | Representação e significado |
-|---|---|
-| Iara | Representa a identidade amazônica, a força, a independência e a conexão com o folclore regional. |
-| Cachorro e gato | Simbolizam os animais atendidos pelo projeto, reforçando a proposta de proteção e adoção responsável. |
-| Cabelo e ondas | Representam o movimento das águas e estabelecem uma associação visual com os rios amazônicos. |
-| Folhagens | Remetem à natureza, à biodiversidade e à identidade ambiental da região. |
-| Flor ora-pro-nóbis | Simboliza a proteção, representando o compromisso do aplicativo com o cuidado e o bem-estar animal. |
-| Patinha | Reforça a identificação com o universo pet e complementa a composição tipográfica. |
+| :--- | :--- |
+| **Iara** | Representa a identidade amazônica, a força, a independência e a conexão com o folclore regional. |
+| **Cachorro e gato** | Simbolizam os animais atendidos pelo projeto, reforçando a proposta de proteção e adoção responsável. |
+| **Cabelo e ondas** | Representam o movimento das águas e estabelecem uma associação visual com os rios amazônicos. |
+| **Folhagens** | Remetem à natureza, à biodiversidade e à identidade ambiental da região. |
+| **Flor ora-pro-nóbis** | Simboliza a proteção, representando o compromisso do aplicativo com o cuidado e o bem-estar animal. |
+| **Patinha** | Reforça a identificação com o universo pet e complementa a composição tipográfica. |
 
 ### A flor ora-pro-nóbis
 
@@ -66,6 +64,7 @@ Sua construção visual apresenta formas orgânicas e letras robustas, contribui
 A escolha busca aproximar a identidade visual do universo dos animais de estimação, utilizando uma linguagem gráfica amigável e facilmente reconhecível.
 
 **Características tipográficas:**
+
 - Formas arredondadas e expressivas;
 - Traços robustos e de forte presença visual;
 - Aparência descontraída e acolhedora;
@@ -75,34 +74,7 @@ A tipografia também contribui para a diferenciação da marca, tornando o nome 
 
 ---
 
-## 2.4. Paleta de cores
-
-A paleta cromática do mYara Pet foi definida considerando a relação entre natureza, identidade amazônica, acolhimento e proteção animal.
-
-As cores foram selecionadas com base em seus significados simbólicos, na psicologia das cores e em suas funções dentro da interface, buscando estabelecer uma identidade visual consistente e agradável.
-
-### Cores principais
-
-| Cor | Código HEX | Significado e aplicação |
-|---|---|---|
-| Verde | `#2E7D32` | Representa natureza, equilíbrio, esperança, saúde e cuidado. Utilizado em botões principais, navegação e ações de destaque. |
-| Azul-petróleo | `#267C83` | Transmite segurança, confiança e estabilidade. Aplicado em informações, links e elementos complementares. |
-
-### Cor de destaque
-
-| Cor | Código HEX | Significado e aplicação |
-|---|---|---|
-| Laranja | `#E67E22` | Transmite acolhimento, energia, entusiasmo e proximidade. Utilizado em botões secundários, avisos e destaques pontuais. |
-
-### Cores neutras
-
-| Cor | Código HEX | Significado e aplicação |
-|---|---|---|
-| Creme claro | `#F5F5F0` | Proporciona conforto visual e suavidade, sendo utilizado em fundos e áreas de conteúdo. |
-| Cinza-escuro | `#263238` | Oferece contraste e uma aparência discreta e profissional. Utilizado em textos, títulos e ícones. |
-| Branco | `#FFFFFF` | Transmite simplicidade e facilita a percepção visual, sendo utilizado em cards, caixas de conteúdo e textos sobre fundos escuros. |
-
-### Relação entre as cores e a identidade da marca
+## 2.4. Relação entre as cores e a identidade da marca
 
 A combinação cromática procura estabelecer uma relação entre a natureza amazônica e a proposta de acolhimento do aplicativo.
 
@@ -126,6 +98,6 @@ Assim, os elementos visuais e semânticos trabalham em conjunto para tornar a ma
 
 ## 2.6. Apresentação do logotipo
 
-![Logotipo mYara Pet](./imagens/logo-myara-pet.png)
+> **[Espaço reservado para a imagem: Logotipo mYara Pet]**
 
 *Logotipo desenvolvido para representar a identidade visual do aplicativo mYara Pet.*
