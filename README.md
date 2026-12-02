@@ -58,7 +58,7 @@ O desenvolvimento contempla seis aspectos principais:
 
 Reunindo referências visuais e estabelecendo os elementos que orientam a identidade estética do aplicativo.
 
-- [Mural de inspiração](design-interface/1-mural-de-inspiracao/README.md)
+- [Mural de inspiração](design-interface/1-mural-de-inspiracao)
 - [Paleta de cores e tipografia](design-interface/2-paleta-tipografia/)
 - [Ícones e ilustrações](design-interface/3-icones-ilustracoes/)
 
