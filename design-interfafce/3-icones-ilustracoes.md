@@ -142,7 +142,8 @@ A representação da Iara acolhendo os animais reforça visualmente a ideia de p
 Assim, os elementos visuais e semânticos trabalham em conjunto para tornar a marca reconhecível e comunicar sua finalidade ao público.
 
 
-# 03. Ícones e Ilustrações
+## 03. Ícones e Ilustrações
+
 
 ## 3.1. Conceito e proposta visual
 
@@ -294,10 +295,8 @@ Assim, os elementos gráficos complementam a identidade da marca e reforçam o p
 **DESIGN IHC | SISTEMAS DE INFORMAÇÃO & ENGENHARIA DE SOFTWARE**
 
 </div>
----
+
 
 <div align="center">
-
-**DESIGN IHC | SISTEMAS DE INFORMAÇÃO & ENGENHARIA DE SOFTWARE**
 
 </div>
