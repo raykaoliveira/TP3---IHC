@@ -1,6 +1,6 @@
 <div align= "center">
 
-  # Ícones e Ilustrações | Identidade visual
+  # Ícones e Ilustrações | Nome e Logotipo
 
   <img src="https://img.shields.io/badge/TP3-DESIGN DE INTERFACE-167D72?style=for-the-badge">
   <img src="https://img.shields.io/badge/ARTEFATO-iCONES E ILUSTRAÇÕES-70CDB5?style=for-the-badge">
@@ -9,7 +9,7 @@
 
 </div>
 
-# 02. Identidade Visual — mYara Pet
+# 02. Nome e Logotipo — mYara Pet
 
 ## 2.1. Conceito e origem do nome
 
