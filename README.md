@@ -133,6 +133,7 @@ TP3-IHC/
 | GitHub | Versionamento e organização do trabalho |
 | Figma Design | Criação das interfaces e prototipação interativa |
 | Canva | Desenvolvimento de materiais gráficos e fontes |
+| Material Symbols & Icon | Ícones para o protótipo |
 
 ---
 
