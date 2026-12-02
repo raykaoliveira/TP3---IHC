@@ -1,3 +1,14 @@
+<div align= "center">
+
+  # Ícones e Ilustrações | Identidade visual
+
+  <img src="https://img.shields.io/badge/TP3-DESIGN DE INTERFACE-167D72?style=for-the-badge">
+  <img src="https://img.shields.io/badge/ARTEFATO-iCONES E ILUSTRAÇÕES-70CDB5?style=for-the-badge">
+  <img src="https://img.shields.io/badge/DISCIPLINA-IHC-E8B7C8?style=for-the-badge">
+
+
+</div>
+
 # 02. Identidade Visual — mYara Pet
 
 ## 2.1. Conceito e origem do nome
@@ -47,11 +58,47 @@ A flor presente no cabelo da personagem é uma representação da ora-pro-nóbis
 
 Dentro da identidade visual do mYara Pet, sua presença está especialmente relacionada à **proteção**, representando o propósito do aplicativo de contribuir para o acolhimento, cuidado e segurança dos animais.
 
-### Composição visual
+### Composição visual e processo de criação
 
-A personagem aparece acolhendo os animais, estabelecendo uma relação visual de afeto e proteção. As ondas e folhagens complementam a ilustração, reforçando a conexão com a natureza amazônica.
+A personagem aparece acolhendo os animais, estabelecendo uma relação visual de afeto e proteção. As ondas e folhagens complementam a ilustração, reforçando a conexão com a natureza amazônica. A tipografia e os elementos gráficos foram organizados para criar uma composição acolhedora, de fácil reconhecimento e coerente com a proposta do produto. 
 
-A tipografia e os elementos gráficos foram organizados para criar uma composição acolhedora, de fácil reconhecimento e coerente com a proposta do produto.
+As referências utilizadas foram as seguintes: 
+
+<div align="center">
+
+Referências para a composição visual 
+
+<img width="1200" height="1600" alt="referências" src="https://github.com/user-attachments/assets/5f1f9f23-be47-4bdc-acce-46f41c1d963b" />
+
+</div>
+
+O desenvolvimento gráfico ocorreu em duas etapas:
+
+1. **Primeira versão (Rascunho digital no ibisPaint):** Desenvolvida manualmente no aplicativo **ibisPaint**, definindo a estrutura inicial da personagem, os animais, o movimento das ondas e os primeiros traços da marca.
+2. **Versão final (Refinamento com IA):** A partir da ilustração base criada no ibisPaint, o logotipo passou por um processo de aprimoramento visual com auxílio de **Inteligência Artificial**, refinando traços, iluminação, texturas e a integração tipográfica.
+
+
+<div align="center">
+  
+Primeira versão do logotipo no ibisPaint | *Esboço inicial criado no ibisPaint.*
+
+<img width="1600" height="1600" alt="WhatsApp Image 2026-12-01 at 16 33 33" src="https://github.com/user-attachments/assets/ca378b82-c699-45c3-8493-a367a0bc72d6" />
+
+</div>
+
+
+> 🎥 **Processo de criação:** [Assista ao timelapse do desenho] (https://drive.google.com/file/d/1-KzlC9_fhxM0AAoHJcwinczSCG5kCRyO/view?usp=drive_link)
+
+A partir da ilustração base feita no ibisPaint, o logotipo passou por um processo de aprimoramento e acabamento visual com auxílio de **Inteligência Artificial**, refinando traços, iluminação, texturas e a integração tipográfica.
+
+<div align="center">
+  
+Logotipo final mYara Pet | *Logotipo final desenvolvido para representar a identidade visual do aplicativo mYara Pet.*
+
+<img width="1920" height="1080" alt="myara pet" src="https://github.com/user-attachments/assets/130685c4-f5f6-4cf9-b50a-d300b88e3a3d" />
+
+</div>
+
 
 ---
 
@@ -96,8 +143,8 @@ Assim, os elementos visuais e semânticos trabalham em conjunto para tornar a ma
 
 ---
 
-## 2.6. Apresentação do logotipo
+<div align="center">
 
-> **[Espaço reservado para a imagem: Logotipo mYara Pet]**
+**DESIGN IHC | SISTEMAS DE INFORMAÇÃO & ENGENHARIA DE SOFTWARE**
 
-*Logotipo desenvolvido para representar a identidade visual do aplicativo mYara Pet.*
+</div>
