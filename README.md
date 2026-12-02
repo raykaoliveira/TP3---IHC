@@ -59,7 +59,7 @@ O desenvolvimento contempla seis aspectos principais:
 Reunindo referências visuais e estabelecendo os elementos que orientam a identidade estética do aplicativo.
 
 - [Mural de inspiração](design-interfafce/1-mural-de-inspiracao.md)
-- [Paleta de cores e tipografia](design-interface/2-paleta-tipografia/)
+- [Paleta de cores e tipografia](design-interfafce/2-paleta-tipografia.md)
 - [Ícones e ilustrações](design-interface/3-icones-ilustracoes/)
 
 ### 02 — Prototipação e Design Final
