@@ -60,7 +60,7 @@ Reunindo referências visuais e estabelecendo os elementos que orientam a identi
 
 - [Mural de inspiração](design-interfafce/1-mural-de-inspiracao.md)
 - [Paleta de cores e tipografia](design-interfafce/2-paleta-tipografia.md)
-- [Ícones e ilustrações](design-interface/3-icones-ilustracoes/)
+- [Ícones e ilustrações](design-interfafce/4-design-final.md)
 
 ### 02 — Prototipação e Design Final
 
