@@ -9,10 +9,10 @@
 
 </div>
 
-## 2.1. Ícones e Ilustrações
+## 1.0. Ícones e Ilustrações
 
 
-## 2.2. Conceito e proposta visual
+## 1.1. Conceito e proposta visual
 
 O sistema de ícones e ilustrações do **mYara Pet** foi desenvolvido com o objetivo de estabelecer uma linguagem visual amigável, intuitiva e coerente com a identidade da marca.
 
@@ -25,7 +25,7 @@ Para isso, foram definidos dois estilos visuais complementares:
 
 A combinação desses estilos permite equilibrar clareza funcional e expressividade, mantendo uma identidade visual consistente com a proposta do produto.
 
-## 2.3. Estilo dos ícones
+## 1.2. Estilo dos ícones
 
 O estilo escolhido para os ícones foi o **Filled**, caracterizado por formas preenchidas, contornos simplificados e aparência visual marcante.
 
@@ -42,7 +42,7 @@ Os ícones utilizam formas arredondadas e uma linguagem gráfica descontraída, 
 - Utilização das cores da identidade visual do mYara Pet;
 - Boa legibilidade em diferentes tamanhos de tela.
 
-## 2.4. Ícones de navegação e funcionalidades
+## 1.3. Ícones de navegação e funcionalidades
 
 Os ícones foram organizados de acordo com as principais funcionalidades previstas para o aplicativo.
 
@@ -73,7 +73,7 @@ Além dos elementos de navegação, foram considerados símbolos para representa
 | X | Erro | Indicação de uma operação não realizada. |
 | Relógio | Em análise | Solicitação de adoção aguardando avaliação. |
 
-## 2.5. Estilo das ilustrações
+## 1.4. Estilo das ilustrações
 
 Para as ilustrações, foi escolhido o estilo **Hand-drawn**, caracterizado por desenhos com aparência artesanal, traços orgânicos e formas expressivas.
 
@@ -90,7 +90,7 @@ As ilustrações contemplam tanto gatos quanto cachorros, considerando a identid
 - Uso equilibrado das cores da identidade da marca;
 - Aparência consistente entre diferentes ilustrações.
 
-## 2.6. Aplicação das ilustrações no aplicativo
+## 1.5. Aplicação das ilustrações no aplicativo
 
 As ilustrações podem ser utilizadas em diferentes situações da interface, principalmente quando o objetivo é transmitir emoções ou complementar mensagens apresentadas pelo sistema.
 
@@ -104,7 +104,7 @@ As ilustrações podem ser utilizadas em diferentes situações da interface, pr
 | Página não encontrada | Personagem com expressão de dúvida. |
 | Carregamento | Pequeno personagem em uma situação de espera. |
 
-## 2.7. Relação com a identidade amazônica
+## 1.6. Relação com a identidade amazônica
 
 A identidade regional também foi considerada na construção das ilustrações.
 
@@ -119,7 +119,7 @@ Entre os elementos considerados estão:
 
 Esses elementos complementam a identidade visual sem comprometer a clareza das informações ou a identificação das funcionalidades.
 
-## 2.8. Comunicabilidade dos ícones e ilustrações
+## 1.7. Comunicabilidade dos ícones e ilustrações
 
 Na perspectiva da Interação Humano-Computador, os ícones e as ilustrações atuam como signos visuais que auxiliam na comunicação entre o sistema e seus usuários.
 
@@ -131,7 +131,7 @@ Por exemplo, após o envio de uma solicitação de adoção, uma ilustração de
 
 Dessa forma, os elementos gráficos contribuem para a compreensão das intenções do sistema e para a interpretação dos feedbacks apresentados durante a interação.
 
-## 2.9. Acessibilidade e consistência visual
+## 1.8. Acessibilidade e consistência visual
 
 Durante a definição dos elementos gráficos, foram considerados critérios de acessibilidade e consistência para proporcionar uma experiência mais compreensível.
 
@@ -147,7 +147,7 @@ Entre os critérios estabelecidos estão:
 
 A consistência semântica também é importante: um mesmo ícone deve preservar seu significado em todas as telas do aplicativo.
 
-## 3.0. Considerações finais
+## 1.9. Considerações finais
 
 A definição dos ícones e das ilustrações do mYara Pet busca estabelecer uma linguagem visual que una funcionalidade, personalidade e identidade regional.
 
@@ -155,7 +155,7 @@ Enquanto os ícones Filled facilitam a identificação das ações e funcionalid
 
 Assim, os elementos gráficos complementam a identidade da marca e reforçam o propósito do aplicativo de incentivar a proteção animal e a adoção responsável.
 
-## 3.1. Conceito e origem do nome
+## 2.0. Conceito e origem do nome
 
 O nome **mYara Pet** surgiu a partir de uma proposta inicial do grupo de desenvolver uma identidade que remetesse diretamente aos animais de estimação. Durante o processo de criação, um dos integrantes sugeriu o apelido "Miau", trazendo uma referência descontraída ao universo dos gatos.
 
@@ -179,7 +179,7 @@ Dessa forma, o nome mYara Pet procura unir regionalidade, personalidade e reconh
 
 ---
 
-## 3.2. Conceito do logotipo
+## 2.1. Conceito do logotipo
 
 O logotipo do **mYara Pet** foi desenvolvido para representar visualmente a proposta do aplicativo por meio da união entre elementos do folclore amazônico, natureza e proteção animal.
 
@@ -246,7 +246,7 @@ Logotipo final mYara Pet | *Logotipo final desenvolvido para representar a ident
 
 ---
 
-## 3.3. Tipografia da marca
+## 2.2. Tipografia da marca
 
 A tipografia escolhida para o logotipo é a **Cherry Bomb One**, uma fonte de aparência arredondada, expressiva e de personalidade marcante.
 
@@ -265,7 +265,7 @@ A tipografia também contribui para a diferenciação da marca, tornando o nome 
 
 ---
 
-## 3.4. Relação entre as cores e a identidade da marca
+## 2.3. Relação entre as cores e a identidade da marca
 
 A combinação cromática procura estabelecer uma relação entre a natureza amazônica e a proposta de acolhimento do aplicativo.
 
@@ -275,7 +275,7 @@ Essa combinação permite transmitir uma identidade amigável, confiável e cone
 
 ---
 
-## 3.5. Relação entre a identidade visual e a proposta do produto
+## 2.4. Relação entre a identidade visual e a proposta do produto
 
 A identidade visual do mYara Pet foi construída para comunicar os valores que orientam o aplicativo: proteção, acolhimento, responsabilidade e conexão regional.
 
@@ -289,7 +289,7 @@ Assim, os elementos visuais e semânticos trabalham em conjunto para tornar a ma
 ## 04. Ícones e Ilustrações
 
 
-## 4.1. Conceito e proposta visual
+## 2.5. Conceito e proposta visual
 
 O sistema de ícones e ilustrações do **mYara Pet** foi desenvolvido com o objetivo de estabelecer uma linguagem visual amigável, intuitiva e coerente com a identidade da marca.
 
@@ -302,7 +302,7 @@ Para isso, foram definidos dois estilos visuais complementares:
 
 A combinação desses estilos permite equilibrar clareza funcional e expressividade, mantendo uma identidade visual consistente com a proposta do produto.
 
-## 4.2. Estilo dos ícones
+## 2.6. Estilo dos ícones
 
 O estilo escolhido para os ícones foi o **Filled**, caracterizado por formas preenchidas, contornos simplificados e aparência visual marcante.
 
@@ -319,7 +319,7 @@ Os ícones utilizam formas arredondadas e uma linguagem gráfica descontraída, 
 - Utilização das cores da identidade visual do mYara Pet;
 - Boa legibilidade em diferentes tamanhos de tela.
 
-## 4.3. Ícones de navegação e funcionalidades
+## 2.7. Ícones de navegação e funcionalidades
 
 Os ícones foram organizados de acordo com as principais funcionalidades previstas para o aplicativo.
 
@@ -350,7 +350,7 @@ Além dos elementos de navegação, foram considerados símbolos para representa
 | X | Erro | Indicação de uma operação não realizada. |
 | Relógio | Em análise | Solicitação de adoção aguardando avaliação. |
 
-## 4.4. Estilo das ilustrações
+## 2.8. Estilo das ilustrações
 
 Para as ilustrações, foi escolhido o estilo **Hand-drawn**, caracterizado por desenhos com aparência artesanal, traços orgânicos e formas expressivas.
 
@@ -367,7 +367,7 @@ As ilustrações contemplam tanto gatos quanto cachorros, considerando a identid
 - Uso equilibrado das cores da identidade da marca;
 - Aparência consistente entre diferentes ilustrações.
 
-## 4.5. Aplicação das ilustrações no aplicativo
+## 2.9. Aplicação das ilustrações no aplicativo
 
 As ilustrações podem ser utilizadas em diferentes situações da interface, principalmente quando o objetivo é transmitir emoções ou complementar mensagens apresentadas pelo sistema.
 
@@ -381,7 +381,7 @@ As ilustrações podem ser utilizadas em diferentes situações da interface, pr
 | Página não encontrada | Personagem com expressão de dúvida. |
 | Carregamento | Pequeno personagem em uma situação de espera. |
 
-## 4.6. Relação com a identidade amazônica
+## 3.0. Relação com a identidade amazônica
 
 A identidade regional também foi considerada na construção das ilustrações.
 
@@ -396,7 +396,7 @@ Entre os elementos considerados estão:
 
 Esses elementos complementam a identidade visual sem comprometer a clareza das informações ou a identificação das funcionalidades.
 
-## 4.7. Comunicabilidade dos ícones e ilustrações
+## 3.1. Comunicabilidade dos ícones e ilustrações
 
 Na perspectiva da Interação Humano-Computador, os ícones e as ilustrações atuam como signos visuais que auxiliam na comunicação entre o sistema e seus usuários.
 
@@ -408,7 +408,7 @@ Por exemplo, após o envio de uma solicitação de adoção, uma ilustração de
 
 Dessa forma, os elementos gráficos contribuem para a compreensão das intenções do sistema e para a interpretação dos feedbacks apresentados durante a interação.
 
-## 4.8. Acessibilidade e consistência visual
+## 3.2. Acessibilidade e consistência visual
 
 Durante a definição dos elementos gráficos, foram considerados critérios de acessibilidade e consistência para proporcionar uma experiência mais compreensível.
 
@@ -424,7 +424,7 @@ Entre os critérios estabelecidos estão:
 
 A consistência semântica também é importante: um mesmo ícone deve preservar seu significado em todas as telas do aplicativo.
 
-## 4.9. Considerações finais
+## 3.2. Considerações finais
 
 A definição dos ícones e das ilustrações do mYara Pet busca estabelecer uma linguagem visual que una funcionalidade, personalidade e identidade regional.
 
