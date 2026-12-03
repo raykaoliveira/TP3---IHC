@@ -76,6 +76,7 @@ Além dos elementos de navegação, foram considerados símbolos para representa
 ## 1.4. Estilo das ilustrações
 
 Para as ilustrações, foi escolhido o estilo **Hand-drawn**, caracterizado por desenhos com aparência artesanal, traços orgânicos e formas expressivas.
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/53f900bf-bfeb-4bf9-bc79-bd7d08b2bd17" />
 
 A proposta busca humanizar a experiência de utilização do aplicativo, aproximando visualmente os usuários dos animais e reforçando a importância da adoção responsável.
 
