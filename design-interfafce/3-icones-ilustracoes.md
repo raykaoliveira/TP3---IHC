@@ -289,6 +289,8 @@ Assim, os elementos visuais e semânticos trabalham em conjunto para tornar a ma
 
 <div align="center">
 
+---
+  
 **DESIGN IHC | SISTEMAS DE INFORMAÇÃO & ENGENHARIA DE SOFTWARE**
 
 </div>
