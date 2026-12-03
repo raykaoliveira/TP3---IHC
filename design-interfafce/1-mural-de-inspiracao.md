@@ -1,5 +1,8 @@
-# Mural de Inspiração
+<div align= "center">
 
+  # Mural de Inspiração
+  
+</div>
 
 Referências visuais que orientam o estilo e a estética desejada para a interface refletindo os sentimnento 
 e experiencias que o aplicativo deve transmitir
