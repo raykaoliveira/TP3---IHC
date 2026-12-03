@@ -23,3 +23,11 @@ A paleta é composta por seis cores principais, cada uma com uma função espec�
 - Branco (#FFFFFF): representa simplicidade, clareza e organização. É utilizado em cartões, caixas de conteúdo e textos sobre fundos escuros, contribuindo para uma melhor distribuição visual dos elementos.
 
 Dessa forma, a combinação das seis cores busca manter o equilíbrio entre estética e funcionalidade. Cada tonalidade foi selecionada não apenas pela sua aparência, mas também pela sensação que pode transmitir ao usuário. Assim, a paleta contribui para uma identidade visual harmoniosa, acessível e intuitiva, fortalecendo a experiência do usuário durante a utilização do aplicativo.
+
+# Justificativa da escolha tipográfica
+
+A escolha das fontes Montserrat e Roboto foi realizada pensando na facilidade de leitura, na organização das informações e na experiência dos usuários durante a utilização do aplicativo.
+
+A Montserrat foi escolhida como fonte principal por apresentar um estilo moderno e marcante, sendo utilizada em títulos e informações de destaque. Já a Roboto foi selecionada como fonte secundária por possuir uma aparência simples e agradável, facilitando a leitura de textos e informações mais extensas.
+
+A combinação das duas tipografias busca proporcionar uma interface visualmente organizada, com boa legibilidade e fácil compreensão, permitindo que diferentes usuários utilizem o aplicativo com conforto e encontrem as informações de maneira rápida e intuitiva.
