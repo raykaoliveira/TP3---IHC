@@ -31,3 +31,5 @@ A escolha das fontes Montserrat e Roboto foi realizada pensando na facilidade de
 A Montserrat foi escolhida como fonte principal por apresentar um estilo moderno e marcante, sendo utilizada em títulos e informações de destaque. Já a Roboto foi selecionada como fonte secundária por possuir uma aparência simples e agradável, facilitando a leitura de textos e informações mais extensas.
 
 A combinação das duas tipografias busca proporcionar uma interface visualmente organizada, com boa legibilidade e fácil compreensão, permitindo que diferentes usuários utilizem o aplicativo com conforto e encontrem as informações de maneira rápida e intuitiva.
+
+<img width="1920" height="1080" alt="myara pet (1)" src="https://github.com/user-attachments/assets/9b245a52-41d4-4c59-9bc4-66a4135fc575" />
