@@ -2,6 +2,10 @@
 
   # Mural de Inspiração
   
+  <img src="https://img.shields.io/badge/TP3-DESIGN DE INTERFACE-167D72?style=for-the-badge">
+  <img src="https://img.shields.io/badge/ARTEFATO- MURAL DE INSPIRACAO-70CDB5?style=for-the-badge">
+  <img src="https://img.shields.io/badge/DISCIPLINA-IHC-E8B7C8?style=for-the-badge">
+
 </div>
 
 Referências visuais que orientam o estilo e a estética desejada para a interface refletindo os sentimnento 
@@ -31,8 +35,13 @@ Dasboards limpos para levantamneto financeiros das feiras: cards de resumo(entra
 
 <img width="1599" height="899" alt="WhatsApp Image 2026-11-27 at 21 27 01" src="https://github.com/user-attachments/assets/ae8155fc-5aa7-45df-984e-635e785324e2" />
 
+---
 
+<div align="center">
 
+**DESIGN IHC | SISTEMAS DE INFORMAÇÃO & ENGENHARIA DE SOFTWARE**
+
+</div>
 
 
 
