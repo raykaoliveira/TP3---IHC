@@ -1,3 +1,13 @@
+<div align= "center">
+
+  # Paleta e tipografia 
+
+  <img src="https://img.shields.io/badge/TP3-DESIGN DE INTERFACE-167D72?style=for-the-badge">
+  <img src="https://img.shields.io/badge/PALETA E TIPOGRAFIA-70CDB5?style=for-the-badge">
+  <img src="https://img.shields.io/badge/DISCIPLINA-IHC-E8B7C8?style=for-the-badge">
+
+
+</div>/
 # Paleta e tipografia 
 
 Este trabalho tem como objetivo apresentar e explorar os conceitos da Teoria das Escolhas e da Teoria das Cores, destacando sua importância no campo do UX e Design. Serão abordados os princípios que orientam as escolhas dos usuários e a influência das cores na percepção, nas emoções e nas decisões. Além disso, busca-se compreender como esses conceitos podem ser aplicados no desenvolvimento de interfaces visuais mais atrativas, intuitivas e acessíveis, proporcionando uma melhor experiência ao usuário.
@@ -29,6 +39,14 @@ Dessa forma, a combinação das seis cores busca manter o equilíbrio entre est�
 A escolha das fontes Montserrat e Roboto foi realizada pensando na facilidade de leitura, na organização das informações e na experiência dos usuários durante a utilização do aplicativo.
 
 A Montserrat foi escolhida como fonte principal por apresentar um estilo moderno e marcante, sendo utilizada em títulos e informações de destaque. Já a Roboto foi selecionada como fonte secundária por possuir uma aparência simples e agradável, facilitando a leitura de textos e informações mais extensas.
+
+---
+
+<div align="center">
+
+**DESIGN IHC | SISTEMAS DE INFORMAÇÃO & ENGENHARIA DE SOFTWARE**
+
+</div>
 
 A combinação das duas tipografias busca proporcionar uma interface visualmente organizada, com boa legibilidade e fácil compreensão, permitindo que diferentes usuários utilizem o aplicativo com conforto e encontrem as informações de maneira rápida e intuitiva.
 
